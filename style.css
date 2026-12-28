@@ -1,0 +1,63 @@
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgb(237, 223, 240);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logo { color: #060606; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+.menu { display: flex; gap: 30px; }
+.menu a { text-decoration: none; color: black; font-weight: bold; }
+.menu a:hover { color: #635bff; }
+
+
+.hero {
+  height: 450px;
+  background-image: url('images/WhatsApp\ Image\ 2026-12-28\ at\ 10.18.40\ PM.jpeg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+.hero h1 {
+  font-size: 48px;
+  text-shadow: 3px 3px 8px black;
+  animation: fadeIn 1.5s ease;
+}
+.hero p { margin: 15px 0; font-size: 18px; text-shadow: 2px 2px 5px black; }
+
+.btn {
+  background: #635bff; color: white; border: none;
+  padding: 10px 25px; border-radius: 8px; cursor: pointer;
+}
+.big { padding: 14px 35px; font-size: 16px; animation: bounce 2s infinite; }
+.btn:hover { background: #4f46e5; }
+
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 50px;
+  flex-wrap: wrap;
+  background: #f5f5f5;
+}
+.card {
+  background: white; width: 300px; padding: 15px;
+  border-radius: 12px; text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-10px); }
+.card img { width: 100%; border-radius: 8px; }
+.card h3 { margin: 15px 0 8px; }
+
+footer { text-align: center; padding: 20px; background: #222; color: white; }
+
